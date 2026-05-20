@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-color: #f8fafc; /* default light */
+  --text-color: #0f172a;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.5s ease;
+}
+
+.weather-clear {
+  --bg-color: #fef08a; /* yellow-200 */
+}
+
+.weather-clouds {
+  --bg-color: #e2e8f0; /* slate-200 */
+}
+
+.weather-rain {
+  --bg-color: #bae6fd; /* sky-200 */
+}
+
+.weather-snow {
+  --bg-color: #f1f5f9; /* slate-100 */
+}
+
+.weather-default {
+  --bg-color: #f8fafc;
+}
